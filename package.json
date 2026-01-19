@@ -1,0 +1,20 @@
+{
+  "name": "ohana",
+  "version": "1.0.0",
+  "description": "gitlab test",
+  "homepage": "https://github.com/acclabtest/ohana#readme",
+  "bugs": {
+    "url": "https://github.com/acclabtest/ohana/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/acclabtest/ohana.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
